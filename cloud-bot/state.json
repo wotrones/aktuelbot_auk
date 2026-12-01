@@ -1,76 +1,109 @@
 {
     "markets": {
         "https://aktuelbrosurler.com/migros/brosurler": {
-            "lastCheckedAt": 1796077843
+            "lastCheckedAt": 1796123213
         },
         "https://aktuelbrosurler.com/bizimtoptanmarket/brosurler": {
-            "lastCheckedAt": 1796077784
+            "lastCheckedAt": 1796123180
         },
         "https://aktuelbrosurler.com/a101/brosurler": {
-            "lastCheckedAt": 1796077797
+            "lastCheckedAt": 1796123184
         },
         "https://aktuelbrosurler.com/bim/brosurler": {
-            "lastCheckedAt": 1796077723
+            "lastCheckedAt": 1796123131
         },
         "https://aktuelbrosurler.com/sok-market/brosurler": {
-            "lastCheckedAt": 1796077830
+            "lastCheckedAt": 1796123203
         },
         "https://aktuelbrosurler.com/carrefour/brosurler": {
-            "lastCheckedAt": 1796077727
+            "lastCheckedAt": 1796123136
         },
         "https://aktuelbrosurler.com/watsons/brosurler": {
-            "lastCheckedAt": 1796077835
+            "lastCheckedAt": 1796123207
         },
         "https://aktuelbrosurler.com/rossmann/brosurler": {
-            "lastCheckedAt": 1796077839
+            "lastCheckedAt": 1796123210
         },
         "https://aktuelbrosurler.com/tarim-kredi-kooperatif_market/brosurler": {
-            "lastCheckedAt": 1796077738
+            "lastCheckedAt": 1796123143
         },
         "https://aktuelbrosurler.com/hakmar/brosurler": {
-            "lastCheckedAt": 1796077774
+            "lastCheckedAt": 1796123173
         },
         "https://aktuelbrosurler.com/gratis/brosurler": {
-            "lastCheckedAt": 1796077779
+            "lastCheckedAt": 1796123177
         },
         "https://aktuelbrosurler.com/altunmarket/brosurler": {
-            "lastCheckedAt": 1796077742
+            "lastCheckedAt": 1796123147
         },
         "https://aktuelbrosurler.com/bicenmarket/brosurler": {
-            "lastCheckedAt": 1796077745
+            "lastCheckedAt": 1796123150
         },
         "https://aktuelbrosurler.com/cagrimarket/brosurler": {
-            "lastCheckedAt": 1796077733
+            "lastCheckedAt": 1796123141
         },
         "https://aktuelbrosurler.com/file-market/brosurler": {
-            "lastCheckedAt": 1796077805
+            "lastCheckedAt": 1796123192
         },
         "https://aktuelbrosurler.com/happycenter/brosurler": {
-            "lastCheckedAt": 1796077752
+            "lastCheckedAt": 1796123155
         },
         "https://aktuelbrosurler.com/kimmarket/brosurler": {
-            "lastCheckedAt": 1796077757
+            "lastCheckedAt": 1796123159
         },
         "https://aktuelbrosurler.com/metrotoptancimarket/brosurler": {
-            "lastCheckedAt": 1796077761
+            "lastCheckedAt": 1796123162
         },
         "https://aktuelbrosurler.com/mopas/brosurler": {
-            "lastCheckedAt": 1796077766
+            "lastCheckedAt": 1796123166
         },
         "https://aktuelbrosurler.com/onurmarket/brosurler": {
-            "lastCheckedAt": 1796077812
+            "lastCheckedAt": 1796123195
         },
         "https://aktuelbrosurler.com/secmarket/brosurler": {
-            "lastCheckedAt": 1796077769
+            "lastCheckedAt": 1796123170
         },
         "https://aktuelbrosurler.com/korkmaz/brosurler": {
-            "lastCheckedAt": 1796077802
+            "lastCheckedAt": 1796123188
         },
         "https://aktuelbrosurler.com/karaca/brosurler": {
-            "lastCheckedAt": 1796077826
+            "lastCheckedAt": 1796123200
         }
     },
-    "queue": [],
+    "queue": [
+        {
+            "source_key": "ab_85607eafff934111829948fd2bf5bcfb",
+            "brochure_key": "85607eafff934111829948fd2bf5bcfb",
+            "market": "Onur Market",
+            "title": "Onur Gurme Market İndirim Bülteni Kataloğu",
+            "href": "https://aktuelbrosurler.com/onur-market/brosurler/onur-gurme-market-indirim-bulteni-katalogu_85607eafff934111829948fd2bf5bcfb",
+            "tries": 0
+        },
+        {
+            "source_key": "ab_3dc83d0f2e934996a7c89ce69a9f3e9a",
+            "brochure_key": "3dc83d0f2e934996a7c89ce69a9f3e9a",
+            "market": "Onur Market",
+            "title": "Bursa Bölgesinde Geçerli İndirim Bülteni Broşürü - Çok Al Az Öde 1 - 14 Aralık",
+            "href": "https://aktuelbrosurler.com/onur-market/brosurler/bursa-bolgesinde-gecerli-indirim-bulteni-brosuru-cok-al-az-ode-1-14-aralik_3dc83d0f2e934996a7c89ce69a9f3e9a",
+            "tries": 0
+        },
+        {
+            "source_key": "ab_b6e9030f5611453ebf17b13fec7c58a2",
+            "brochure_key": "b6e9030f5611453ebf17b13fec7c58a2",
+            "market": "Onur Market",
+            "title": "İstanbul & Trakya Bölgesinde Geçerli İndirim Bülteni Broşürü - Çok Al Az Öde 1 - 14 Aralık",
+            "href": "https://aktuelbrosurler.com/onur-market/brosurler/istanbul-trakya-bolgesinde-gecerli-indirim-bulteni-brosuru-cok-al-az-ode-1-14-aralik_b6e9030f5611453ebf17b13fec7c58a2",
+            "tries": 0
+        },
+        {
+            "source_key": "ab_41a29b391dcc48fba28b0b2ec36c1813",
+            "brochure_key": "41a29b391dcc48fba28b0b2ec36c1813",
+            "market": "Watsons",
+            "title": "Watsons Aralık 2026 Ürünler, İndirim ve Kampanya Kataloğu",
+            "href": "https://aktuelbrosurler.com/watsons/brosurler/watsons-aralik-2026-urunler-indirim-ve-kampanya-katalogu_41a29b391dcc48fba28b0b2ec36c1813",
+            "tries": 0
+        }
+    ],
     "uploaded": {
         "ab_23cd4c80453844faada4ebd1c9aa8985": true,
         "ab_ae00fd6a1c944481a7aa70ddf2bca39f": true,
@@ -1828,7 +1861,12 @@
         "ab_e570425acb024b7da45f021ed2f12dc2": true,
         "ab_7826b04d0ab04198b155e16de76810bb": true,
         "ab_6e574720026f425ab7dc25a40b877033": true,
-        "ab_f3f7d2101eae4873a126f8d41dedaef8": true
+        "ab_f3f7d2101eae4873a126f8d41dedaef8": true,
+        "ab_cd1c8dee9cad4815980ea17785b4f5ef": true,
+        "ab_a3dd235899374b5d96e92c910fec1a15": true,
+        "ab_fe2bc651f26b42c6bcad9d5757b3a59b": true,
+        "ab_154f86c6c8394e35a8a38bb3ce0ffe5d": true,
+        "ab_5f1c07b2dc75449bab827b58cc9fc537": true
     },
-    "lastDrainAt": 1796078396
+    "lastDrainAt": 1796124266
 }
