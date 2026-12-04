@@ -1,100 +1,76 @@
 {
     "markets": {
         "https://aktuelbrosurler.com/migros/brosurler": {
-            "lastCheckedAt": 1796400346
+            "lastCheckedAt": 1796425908
         },
         "https://aktuelbrosurler.com/bizimtoptanmarket/brosurler": {
-            "lastCheckedAt": 1796400309
+            "lastCheckedAt": 1796425868
         },
         "https://aktuelbrosurler.com/a101/brosurler": {
-            "lastCheckedAt": 1796400313
+            "lastCheckedAt": 1796425872
         },
         "https://aktuelbrosurler.com/bim/brosurler": {
-            "lastCheckedAt": 1796400256
+            "lastCheckedAt": 1796425819
         },
         "https://aktuelbrosurler.com/sok-market/brosurler": {
-            "lastCheckedAt": 1796400335
+            "lastCheckedAt": 1796425891
         },
         "https://aktuelbrosurler.com/carrefour/brosurler": {
-            "lastCheckedAt": 1796400259
+            "lastCheckedAt": 1796425823
         },
         "https://aktuelbrosurler.com/watsons/brosurler": {
-            "lastCheckedAt": 1796400339
+            "lastCheckedAt": 1796425894
         },
         "https://aktuelbrosurler.com/rossmann/brosurler": {
-            "lastCheckedAt": 1796400343
+            "lastCheckedAt": 1796425902
         },
         "https://aktuelbrosurler.com/tarim-kredi-kooperatif_market/brosurler": {
-            "lastCheckedAt": 1796400267
+            "lastCheckedAt": 1796425831
         },
         "https://aktuelbrosurler.com/hakmar/brosurler": {
-            "lastCheckedAt": 1796400301
+            "lastCheckedAt": 1796425862
         },
         "https://aktuelbrosurler.com/gratis/brosurler": {
-            "lastCheckedAt": 1796400306
+            "lastCheckedAt": 1796425864
         },
         "https://aktuelbrosurler.com/altunmarket/brosurler": {
-            "lastCheckedAt": 1796400270
+            "lastCheckedAt": 1796425836
         },
         "https://aktuelbrosurler.com/bicenmarket/brosurler": {
-            "lastCheckedAt": 1796400279
+            "lastCheckedAt": 1796425838
         },
         "https://aktuelbrosurler.com/cagrimarket/brosurler": {
-            "lastCheckedAt": 1796400263
+            "lastCheckedAt": 1796425827
         },
         "https://aktuelbrosurler.com/file-market/brosurler": {
-            "lastCheckedAt": 1796400323
+            "lastCheckedAt": 1796425881
         },
         "https://aktuelbrosurler.com/happycenter/brosurler": {
-            "lastCheckedAt": 1796400283
+            "lastCheckedAt": 1796425842
         },
         "https://aktuelbrosurler.com/kimmarket/brosurler": {
-            "lastCheckedAt": 1796400286
+            "lastCheckedAt": 1796425846
         },
         "https://aktuelbrosurler.com/metrotoptancimarket/brosurler": {
-            "lastCheckedAt": 1796400290
+            "lastCheckedAt": 1796425850
         },
         "https://aktuelbrosurler.com/mopas/brosurler": {
-            "lastCheckedAt": 1796400294
+            "lastCheckedAt": 1796425854
         },
         "https://aktuelbrosurler.com/onurmarket/brosurler": {
-            "lastCheckedAt": 1796400326
+            "lastCheckedAt": 1796425884
         },
         "https://aktuelbrosurler.com/secmarket/brosurler": {
-            "lastCheckedAt": 1796400298
+            "lastCheckedAt": 1796425858
         },
         "https://aktuelbrosurler.com/korkmaz/brosurler": {
-            "lastCheckedAt": 1796400319
+            "lastCheckedAt": 1796425876
         },
         "https://aktuelbrosurler.com/karaca/brosurler": {
-            "lastCheckedAt": 1796400330
+            "lastCheckedAt": 1796425888
         }
     },
     "queue": [
-        {
-            "source_key": "ab_973f37705e41451981419f10084846b9",
-            "brochure_key": "973f37705e41451981419f10084846b9",
-            "market": "Rossmann",
-            "title": "Aralık Makyaj Kataloğu",
-            "href": "https://aktuelbrosurler.com/rossmann/brosurler/aralik-makyaj-katalogu_973f37705e41451981419f10084846b9",
-            "tries": 0
-        },
-        {
-            "source_key": "ab_84deed9a9309432989d7235dc2a5da3e",
-            "brochure_key": "84deed9a9309432989d7235dc2a5da3e",
-            "market": "Migros",
-            "title": "5M Migros'larda Geçerli İndirim Bülteni Kataloğu - Migros İle Yeni Yıl Hepimize İyi Gelecek!",
-            "href": "https://aktuelbrosurler.com/migros/brosurler/5m-migros-larda-gecerli-indirim-bulteni-katalogu-migros-ile-yeni-yil-hepimize-iyi-gelecek_84deed9a9309432989d7235dc2a5da3e",
-            "tries": 0
-        },
-        {
-            "source_key": "ab_f7fe9db17d9e47438b002a589523aa29",
-            "brochure_key": "f7fe9db17d9e47438b002a589523aa29",
-            "market": "Migros",
-            "title": "5M Migros'larda Geçerli İndirim Bülteni Kataloğu - Her 50 TL'lik Alışverişe Seç-Al",
-            "href": "https://aktuelbrosurler.com/migros/brosurler/5m-migros-larda-gecerli-indirim-bulteni-katalogu-her-50-tl-lik-alisverise-sec-al_f7fe9db17d9e47438b002a589523aa29",
-            "tries": 0
-        },
         {
             "source_key": "ab_aa8c6051f0bd40949d8583d7e730dd5a",
             "brochure_key": "aa8c6051f0bd40949d8583d7e730dd5a",
@@ -296,6 +272,93 @@
             "market": "A101",
             "title": "10 TL ve Üzeri Alışverişlerde İndirimli Fırsat Ürünleri Broşürü 5-11 Aralık 2026",
             "href": "https://aktuelbrosurler.com/a101/brosurler/10-tl-ve-uzeri-alisverislerde-indirimli-firsat-urunleri-brosuru-5-11-aralik-2026_6e660a652c3a491ba42a7004da5a1481",
+            "tries": 0,
+            "not_before": "2026-12-05"
+        },
+        {
+            "source_key": "ab_4c9ce48362e04a359da65683438aa284",
+            "brochure_key": "4c9ce48362e04a359da65683438aa284",
+            "market": "Bim",
+            "title": "Bim İndirimli Ürünler Broşürü 4-31 Aralık",
+            "href": "https://aktuelbrosurler.com/bim/brosurler/bim-indirimli-urunler-brosuru-4-31-aralik_4c9ce48362e04a359da65683438aa284",
+            "tries": 0
+        },
+        {
+            "source_key": "ab_82e3712476dd4e55a60de143d52c7175",
+            "brochure_key": "82e3712476dd4e55a60de143d52c7175",
+            "market": "Bim",
+            "title": "Bim İndirimli Ürünler Broşürü 5-6 Aralık",
+            "href": "https://aktuelbrosurler.com/bim/brosurler/bim-indirimli-urunler-brosuru-5-6-aralik_82e3712476dd4e55a60de143d52c7175",
+            "tries": 0,
+            "not_before": "2026-12-05"
+        },
+        {
+            "source_key": "ab_9233f5f93aaf4eda9181f93b10028178",
+            "brochure_key": "9233f5f93aaf4eda9181f93b10028178",
+            "market": "Bim",
+            "title": "Bim İndirimli Ürünler Broşürü 5-11 Aralık",
+            "href": "https://aktuelbrosurler.com/bim/brosurler/bim-indirimli-urunler-brosuru-5-11-aralik_9233f5f93aaf4eda9181f93b10028178",
+            "tries": 0,
+            "not_before": "2026-12-05"
+        },
+        {
+            "source_key": "ab_69c4ec50821348b9bf0772bfc7183148",
+            "brochure_key": "69c4ec50821348b9bf0772bfc7183148",
+            "market": "Tarım Kooperatif",
+            "title": "Tarım Kredi Kooperatif Market İndirim Bülteni Broşürü - Hafta Sonuna Özel Fırsatlar",
+            "href": "https://aktuelbrosurler.com/tarim-kredi-kooperatif-market/brosurler/tarim-kredi-kooperatif-market-indirim-bulteni-brosuru-hafta-sonuna-ozel-firsatlar_69c4ec50821348b9bf0772bfc7183148",
+            "tries": 0
+        },
+        {
+            "source_key": "ab_9f9d8f0f16f6417a9988a71c458e5676",
+            "brochure_key": "9f9d8f0f16f6417a9988a71c458e5676",
+            "market": "Happy Center",
+            "title": "Hafta Sonuna Özel Fırsat Ürünleri Broşürü",
+            "href": "https://aktuelbrosurler.com/happy-center/brosurler/hafta-sonuna-ozel-firsat-urunleri-brosuru_9f9d8f0f16f6417a9988a71c458e5676",
+            "tries": 0
+        },
+        {
+            "source_key": "ab_7b1f99a8949644f28152b7dacb5b328d",
+            "brochure_key": "7b1f99a8949644f28152b7dacb5b328d",
+            "market": "Kim Market",
+            "title": "Marmara Bölgesi Mağazalarında Geçerli İndirim Bülteni Broşürü 5-9 Aralık 2026",
+            "href": "https://aktuelbrosurler.com/kim-market/brosurler/marmara-bolgesi-magazalarinda-gecerli-indirim-bulteni-brosuru-5-9-aralik-2026_7b1f99a8949644f28152b7dacb5b328d",
+            "tries": 0,
+            "not_before": "2026-12-05"
+        },
+        {
+            "source_key": "ab_640b5c282fe4487b9190a11cd52df270",
+            "brochure_key": "640b5c282fe4487b9190a11cd52df270",
+            "market": "Kim Market",
+            "title": "Ege Bölgesi Mağazalarında Geçerli İndirim Bülteni Broşürü 5-9 Aralık 2026",
+            "href": "https://aktuelbrosurler.com/kim-market/brosurler/ege-bolgesi-magazalarinda-gecerli-indirim-bulteni-brosuru-5-9-aralik-2026_640b5c282fe4487b9190a11cd52df270",
+            "tries": 0,
+            "not_before": "2026-12-05"
+        },
+        {
+            "source_key": "ab_2eab8319296f49419d21bbfa122fa662",
+            "brochure_key": "2eab8319296f49419d21bbfa122fa662",
+            "market": "A101",
+            "title": "A101 Aldın Aldın Aktüel Ürünler Broşürü 10 Aralık 2026'dan İtibaren Stoklarla Sınırlı",
+            "href": "https://aktuelbrosurler.com/a101/brosurler/a101-aldin-aldin-aktuel-urunler-brosuru-10-aralik-2026-dan-itibaren-stoklarla-sinirli_2eab8319296f49419d21bbfa122fa662",
+            "tries": 0,
+            "not_before": "2026-12-10"
+        },
+        {
+            "source_key": "ab_a63174a1fc0643f3a3d17cc67071ac38",
+            "brochure_key": "a63174a1fc0643f3a3d17cc67071ac38",
+            "market": "A101",
+            "title": "Kişisel Bakım Ürünlerinde İndirim 5-6 Aralık",
+            "href": "https://aktuelbrosurler.com/a101/brosurler/kisisel-bakim-urunlerinde-indirim-5-6-aralik_a63174a1fc0643f3a3d17cc67071ac38",
+            "tries": 0,
+            "not_before": "2026-12-05"
+        },
+        {
+            "source_key": "ab_a9237eebb3e44e8db2f5eb3c71593046",
+            "brochure_key": "a9237eebb3e44e8db2f5eb3c71593046",
+            "market": "Şok Market",
+            "title": "Hafta Sonuna Özel Fırsat Ürünleri Broşürü 5-7 Aralık",
+            "href": "https://aktuelbrosurler.com/sok-market/brosurler/hafta-sonuna-ozel-firsat-urunleri-brosuru-5-7-aralik_a9237eebb3e44e8db2f5eb3c71593046",
             "tries": 0,
             "not_before": "2026-12-05"
         }
@@ -2096,7 +2159,10 @@
         "ab_8265721854d44489a44162723fac77b0": true,
         "ab_76242afbde8d4ee08f6beb1fed6c1f42": true,
         "ab_e721c3deb8054ec5a653bfecd874b5d5": true,
-        "ab_63e6183818174e03aec38f61bb21252e": true
+        "ab_63e6183818174e03aec38f61bb21252e": true,
+        "ab_973f37705e41451981419f10084846b9": true,
+        "ab_84deed9a9309432989d7235dc2a5da3e": true,
+        "ab_f7fe9db17d9e47438b002a589523aa29": true
     },
-    "lastDrainAt": 1796401370
+    "lastDrainAt": 1796427263
 }
