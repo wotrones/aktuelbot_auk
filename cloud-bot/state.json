@@ -1,213 +1,76 @@
 {
     "markets": {
         "https://aktuelbrosurler.com/migros/brosurler": {
-            "lastCheckedAt": 1796444389
+            "lastCheckedAt": 1796477485
         },
         "https://aktuelbrosurler.com/bizimtoptanmarket/brosurler": {
-            "lastCheckedAt": 1796444359
+            "lastCheckedAt": 1796477439
         },
         "https://aktuelbrosurler.com/a101/brosurler": {
-            "lastCheckedAt": 1796444362
+            "lastCheckedAt": 1796477444
         },
         "https://aktuelbrosurler.com/bim/brosurler": {
-            "lastCheckedAt": 1796444300
+            "lastCheckedAt": 1796477382
         },
         "https://aktuelbrosurler.com/sok-market/brosurler": {
-            "lastCheckedAt": 1796444377
+            "lastCheckedAt": 1796477473
         },
         "https://aktuelbrosurler.com/carrefour/brosurler": {
-            "lastCheckedAt": 1796444303
+            "lastCheckedAt": 1796477386
         },
         "https://aktuelbrosurler.com/watsons/brosurler": {
-            "lastCheckedAt": 1796444381
+            "lastCheckedAt": 1796477477
         },
         "https://aktuelbrosurler.com/rossmann/brosurler": {
-            "lastCheckedAt": 1796444384
+            "lastCheckedAt": 1796477482
         },
         "https://aktuelbrosurler.com/tarim-kredi-kooperatif_market/brosurler": {
-            "lastCheckedAt": 1796444309
+            "lastCheckedAt": 1796477394
         },
         "https://aktuelbrosurler.com/hakmar/brosurler": {
-            "lastCheckedAt": 1796444346
+            "lastCheckedAt": 1796477428
         },
         "https://aktuelbrosurler.com/gratis/brosurler": {
-            "lastCheckedAt": 1796444352
+            "lastCheckedAt": 1796477433
         },
         "https://aktuelbrosurler.com/altunmarket/brosurler": {
-            "lastCheckedAt": 1796444314
+            "lastCheckedAt": 1796477398
         },
         "https://aktuelbrosurler.com/bicenmarket/brosurler": {
-            "lastCheckedAt": 1796444317
+            "lastCheckedAt": 1796477402
         },
         "https://aktuelbrosurler.com/cagrimarket/brosurler": {
-            "lastCheckedAt": 1796444305
+            "lastCheckedAt": 1796477390
         },
         "https://aktuelbrosurler.com/file-market/brosurler": {
-            "lastCheckedAt": 1796444368
+            "lastCheckedAt": 1796477452
         },
         "https://aktuelbrosurler.com/happycenter/brosurler": {
-            "lastCheckedAt": 1796444322
+            "lastCheckedAt": 1796477407
         },
         "https://aktuelbrosurler.com/kimmarket/brosurler": {
-            "lastCheckedAt": 1796444325
+            "lastCheckedAt": 1796477411
         },
         "https://aktuelbrosurler.com/metrotoptancimarket/brosurler": {
-            "lastCheckedAt": 1796444332
+            "lastCheckedAt": 1796477415
         },
         "https://aktuelbrosurler.com/mopas/brosurler": {
-            "lastCheckedAt": 1796444335
+            "lastCheckedAt": 1796477420
         },
         "https://aktuelbrosurler.com/onurmarket/brosurler": {
-            "lastCheckedAt": 1796444371
+            "lastCheckedAt": 1796477465
         },
         "https://aktuelbrosurler.com/secmarket/brosurler": {
-            "lastCheckedAt": 1796444339
+            "lastCheckedAt": 1796477424
         },
         "https://aktuelbrosurler.com/korkmaz/brosurler": {
-            "lastCheckedAt": 1796444366
+            "lastCheckedAt": 1796477448
         },
         "https://aktuelbrosurler.com/karaca/brosurler": {
-            "lastCheckedAt": 1796444374
+            "lastCheckedAt": 1796477469
         }
     },
     "queue": [
-        {
-            "source_key": "ab_336ec8b14f0b442297290534a0f65e85",
-            "brochure_key": "336ec8b14f0b442297290534a0f65e85",
-            "market": "Bim",
-            "title": "Bim İndirimli Ürünler Broşürü 4-31 Aralık",
-            "href": "https://aktuelbrosurler.com/bim/brosurler/bim-indirimli-urunler-brosuru-4-31-aralik_336ec8b14f0b442297290534a0f65e85",
-            "tries": 0
-        },
-        {
-            "source_key": "ab_598755f0a91a4920adc79148fd436e34",
-            "brochure_key": "598755f0a91a4920adc79148fd436e34",
-            "market": "Bim",
-            "title": "Bim İndirimli Ürünler Broşürü 4-31 Aralık",
-            "href": "https://aktuelbrosurler.com/bim/brosurler/bim-indirimli-urunler-brosuru-4-31-aralik_598755f0a91a4920adc79148fd436e34",
-            "tries": 0
-        },
-        {
-            "source_key": "ab_68b1977b71744cdabc1f04fefb6660e7",
-            "brochure_key": "68b1977b71744cdabc1f04fefb6660e7",
-            "market": "Bim",
-            "title": "Bim İndirimli Ürünler Broşürü 4-7 Aralık",
-            "href": "https://aktuelbrosurler.com/bim/brosurler/bim-indirimli-urunler-brosuru-4-7-aralik_68b1977b71744cdabc1f04fefb6660e7",
-            "tries": 0
-        },
-        {
-            "source_key": "ab_2daef62ce7b8468d978e3cb4fa97316d",
-            "brochure_key": "2daef62ce7b8468d978e3cb4fa97316d",
-            "market": "Bim",
-            "title": "Bim Fırsat Ürünleri Broşürü 4-31 Aralık",
-            "href": "https://aktuelbrosurler.com/bim/brosurler/bim-firsat-urunleri-brosuru-4-31-aralik_2daef62ce7b8468d978e3cb4fa97316d",
-            "tries": 0
-        },
-        {
-            "source_key": "ab_751a47e5393f4034aa2c0ce9117bf461",
-            "brochure_key": "751a47e5393f4034aa2c0ce9117bf461",
-            "market": "Bim",
-            "title": "Bim İndirimli Ürünler Broşürü 4-7 Aralık",
-            "href": "https://aktuelbrosurler.com/bim/brosurler/bim-indirimli-urunler-brosuru-4-7-aralik_751a47e5393f4034aa2c0ce9117bf461",
-            "tries": 0
-        },
-        {
-            "source_key": "ab_d8655fcc941b4b05b275e417630ad289",
-            "brochure_key": "d8655fcc941b4b05b275e417630ad289",
-            "market": "Bim",
-            "title": "Bim İndirimli Ürünler Broşürü 4-7 Aralık",
-            "href": "https://aktuelbrosurler.com/bim/brosurler/bim-indirimli-urunler-brosuru-4-7-aralik_d8655fcc941b4b05b275e417630ad289",
-            "tries": 0
-        },
-        {
-            "source_key": "ab_75e9363548474064b9ba2e0435517fbc",
-            "brochure_key": "75e9363548474064b9ba2e0435517fbc",
-            "market": "Tarım Kooperatif",
-            "title": "KOOP’ta Cuma Fırsatı! Mandalina KG 19,90 TL",
-            "href": "https://aktuelbrosurler.com/tarim-kredi-kooperatif-market/brosurler/koop-ta-cuma-firsati-mandalina-kg-19-90-tl_75e9363548474064b9ba2e0435517fbc",
-            "tries": 0
-        },
-        {
-            "source_key": "ab_4b1b16aa93cd4dfb8f7b2e08e5f249a8",
-            "brochure_key": "4b1b16aa93cd4dfb8f7b2e08e5f249a8",
-            "market": "Altun Market",
-            "title": "Altun Market İndirim Bülteni Broşürü",
-            "href": "https://aktuelbrosurler.com/altun-market/brosurler/altun-market-indirim-bulteni-brosuru_4b1b16aa93cd4dfb8f7b2e08e5f249a8",
-            "tries": 0
-        },
-        {
-            "source_key": "ab_c851421bec494486a1b9a1014b2c0893",
-            "brochure_key": "c851421bec494486a1b9a1014b2c0893",
-            "market": "Biçen Market",
-            "title": "Hafta Sonuna Özel Fırsat Ürünleri Broşürü",
-            "href": "https://aktuelbrosurler.com/bicen-market/brosurler/hafta-sonuna-ozel-firsat-urunleri-brosuru_c851421bec494486a1b9a1014b2c0893",
-            "tries": 0
-        },
-        {
-            "source_key": "ab_8952c91b611540f0b7a166c024aab82b",
-            "brochure_key": "8952c91b611540f0b7a166c024aab82b",
-            "market": "Mopaş",
-            "title": "Fırsat Ürünleri",
-            "href": "https://aktuelbrosurler.com/mopas/brosurler/firsat-urunleri_8952c91b611540f0b7a166c024aab82b",
-            "tries": 0
-        },
-        {
-            "source_key": "ab_ce9134902abc4e11a0ebe0a9c53c48bd",
-            "brochure_key": "ce9134902abc4e11a0ebe0a9c53c48bd",
-            "market": "Hakmar",
-            "title": "Hafta Sonuna Özel Fırsat Ürünleri Broşürü",
-            "href": "https://aktuelbrosurler.com/hakmar/brosurler/hafta-sonuna-ozel-firsat-urunleri-brosuru_ce9134902abc4e11a0ebe0a9c53c48bd",
-            "tries": 0
-        },
-        {
-            "source_key": "ab_29523d826ce64a0b9aefd45b25aa1058",
-            "brochure_key": "29523d826ce64a0b9aefd45b25aa1058",
-            "market": "Bizim Toptan Market",
-            "title": "Bizim Toptan Market İndirim Bülteni Broşürü - Hafta Sonuna Özel Fırsatlar",
-            "href": "https://aktuelbrosurler.com/bizim-toptan-market/brosurler/bizim-toptan-market-indirim-bulteni-brosuru-hafta-sonuna-ozel-firsatlar_29523d826ce64a0b9aefd45b25aa1058",
-            "tries": 0
-        },
-        {
-            "source_key": "ab_5f28907e52b24f1d9dfab7fdf86a6d7b",
-            "brochure_key": "5f28907e52b24f1d9dfab7fdf86a6d7b",
-            "market": "Rossmann",
-            "title": "Yılbaşı Kataloğu",
-            "href": "https://aktuelbrosurler.com/rossmann/brosurler/yilbasi-katalogu_5f28907e52b24f1d9dfab7fdf86a6d7b",
-            "tries": 0
-        },
-        {
-            "source_key": "ab_09e56282f7a14b248cfdda63772001e3",
-            "brochure_key": "09e56282f7a14b248cfdda63772001e3",
-            "market": "Bim",
-            "title": "Bim Aktüel Ürünler İndirim Bülteni Broşürü 11 Aralık 2026'dan İtibaren Stoklarla Sınırlı",
-            "href": "https://aktuelbrosurler.com/bim/brosurler/bim-aktuel-urunler-indirim-bulteni-brosuru-11-aralik-2026-dan-itibaren-stoklarla-sinirli_09e56282f7a14b248cfdda63772001e3",
-            "tries": 0,
-            "not_before": "2026-12-11"
-        },
-        {
-            "source_key": "ab_9f6d6f8c9c714a719a350af7f9774309",
-            "brochure_key": "9f6d6f8c9c714a719a350af7f9774309",
-            "market": "Bim",
-            "title": "Meyve ve Sebze İndirimleri Broşürü",
-            "href": "https://aktuelbrosurler.com/bim/brosurler/meyve-ve-sebze-indirimleri-brosuru_9f6d6f8c9c714a719a350af7f9774309",
-            "tries": 0
-        },
-        {
-            "source_key": "ab_6bb2278812ab43adafd388c49e2d0dca",
-            "brochure_key": "6bb2278812ab43adafd388c49e2d0dca",
-            "market": "Tarım Kooperatif",
-            "title": "Koop Market’te Cuma Fırsatları!",
-            "href": "https://aktuelbrosurler.com/tarim-kredi-kooperatif-market/brosurler/koop-market-te-cuma-firsatlari_6bb2278812ab43adafd388c49e2d0dca",
-            "tries": 0
-        },
-        {
-            "source_key": "ab_9fcdf6b8d0cc4526adc15ce29c6530ee",
-            "brochure_key": "9fcdf6b8d0cc4526adc15ce29c6530ee",
-            "market": "Altun Market",
-            "title": "Hafta Sonuna Özel Meyve ve Sebze Reyonu Fırsatları",
-            "href": "https://aktuelbrosurler.com/altun-market/brosurler/hafta-sonuna-ozel-meyve-ve-sebze-reyonu-firsatlari_9fcdf6b8d0cc4526adc15ce29c6530ee",
-            "tries": 0
-        },
         {
             "source_key": "ab_6500eb0ca63a4117984863b49b4e006b",
             "brochure_key": "6500eb0ca63a4117984863b49b4e006b",
@@ -345,6 +208,22 @@
             "href": "https://aktuelbrosurler.com/sok-market/brosurler/hafta-sonuna-ozel-firsat-urunleri-brosuru-5-7-aralik_a9237eebb3e44e8db2f5eb3c71593046",
             "tries": 0,
             "not_before": "2026-12-05"
+        },
+        {
+            "source_key": "ab_8fa08739b87a4d1fbff1e969b25cb10e",
+            "brochure_key": "8fa08739b87a4d1fbff1e969b25cb10e",
+            "market": "Kim Market",
+            "title": "Marmara Bölgesi Mağazalarında Çarşamba Günü Geçerli Manav Reyonu Fırsatları",
+            "href": "https://aktuelbrosurler.com/kim-market/brosurler/marmara-bolgesi-magazalarinda-carsamba-gunu-gecerli-manav-reyonu-firsatlari_8fa08739b87a4d1fbff1e969b25cb10e",
+            "tries": 0
+        },
+        {
+            "source_key": "ab_336ec8b14f0b442297290534a0f65e85",
+            "brochure_key": "336ec8b14f0b442297290534a0f65e85",
+            "market": "Bim",
+            "title": "Bim İndirimli Ürünler Broşürü 4-31 Aralık",
+            "href": "https://aktuelbrosurler.com/bim/brosurler/bim-indirimli-urunler-brosuru-4-31-aralik_336ec8b14f0b442297290534a0f65e85",
+            "tries": 1
         }
     ],
     "uploaded": {
@@ -2148,7 +2027,23 @@
         "ab_84deed9a9309432989d7235dc2a5da3e": true,
         "ab_f7fe9db17d9e47438b002a589523aa29": true,
         "ab_aa8c6051f0bd40949d8583d7e730dd5a": true,
-        "ab_fb325e18dc4a4401b1224e69c8320459": true
+        "ab_fb325e18dc4a4401b1224e69c8320459": true,
+        "ab_598755f0a91a4920adc79148fd436e34": true,
+        "ab_68b1977b71744cdabc1f04fefb6660e7": true,
+        "ab_2daef62ce7b8468d978e3cb4fa97316d": true,
+        "ab_751a47e5393f4034aa2c0ce9117bf461": true,
+        "ab_d8655fcc941b4b05b275e417630ad289": true,
+        "ab_75e9363548474064b9ba2e0435517fbc": true,
+        "ab_4b1b16aa93cd4dfb8f7b2e08e5f249a8": true,
+        "ab_c851421bec494486a1b9a1014b2c0893": true,
+        "ab_8952c91b611540f0b7a166c024aab82b": true,
+        "ab_ce9134902abc4e11a0ebe0a9c53c48bd": true,
+        "ab_29523d826ce64a0b9aefd45b25aa1058": true,
+        "ab_5f28907e52b24f1d9dfab7fdf86a6d7b": true,
+        "ab_09e56282f7a14b248cfdda63772001e3": true,
+        "ab_9f6d6f8c9c714a719a350af7f9774309": true,
+        "ab_6bb2278812ab43adafd388c49e2d0dca": true,
+        "ab_9fcdf6b8d0cc4526adc15ce29c6530ee": true
     },
-    "lastDrainAt": 1796445417
+    "lastDrainAt": 1796478418
 }
