@@ -1,86 +1,76 @@
 {
     "markets": {
         "https://aktuelbrosurler.com/migros/brosurler": {
-            "lastCheckedAt": 1797466251
+            "lastCheckedAt": 1797486508
         },
         "https://aktuelbrosurler.com/bizimtoptanmarket/brosurler": {
-            "lastCheckedAt": 1797466216
+            "lastCheckedAt": 1797486455
         },
         "https://aktuelbrosurler.com/a101/brosurler": {
-            "lastCheckedAt": 1797466220
+            "lastCheckedAt": 1797486459
         },
         "https://aktuelbrosurler.com/bim/brosurler": {
-            "lastCheckedAt": 1797466169
+            "lastCheckedAt": 1797486389
         },
         "https://aktuelbrosurler.com/sok-market/brosurler": {
-            "lastCheckedAt": 1797466242
+            "lastCheckedAt": 1797486497
         },
         "https://aktuelbrosurler.com/carrefour/brosurler": {
-            "lastCheckedAt": 1797466174
+            "lastCheckedAt": 1797486392
         },
         "https://aktuelbrosurler.com/watsons/brosurler": {
-            "lastCheckedAt": 1797466245
+            "lastCheckedAt": 1797486501
         },
         "https://aktuelbrosurler.com/rossmann/brosurler": {
-            "lastCheckedAt": 1797466247
+            "lastCheckedAt": 1797486505
         },
         "https://aktuelbrosurler.com/tarim-kredi-kooperatif_market/brosurler": {
-            "lastCheckedAt": 1797466181
+            "lastCheckedAt": 1797486400
         },
         "https://aktuelbrosurler.com/hakmar/brosurler": {
-            "lastCheckedAt": 1797466209
+            "lastCheckedAt": 1797486447
         },
         "https://aktuelbrosurler.com/gratis/brosurler": {
-            "lastCheckedAt": 1797466213
+            "lastCheckedAt": 1797486450
         },
         "https://aktuelbrosurler.com/altunmarket/brosurler": {
-            "lastCheckedAt": 1797466185
+            "lastCheckedAt": 1797486404
         },
         "https://aktuelbrosurler.com/bicenmarket/brosurler": {
-            "lastCheckedAt": 1797466189
+            "lastCheckedAt": 1797486407
         },
         "https://aktuelbrosurler.com/cagrimarket/brosurler": {
-            "lastCheckedAt": 1797466178
+            "lastCheckedAt": 1797486396
         },
         "https://aktuelbrosurler.com/file-market/brosurler": {
-            "lastCheckedAt": 1797466229
+            "lastCheckedAt": 1797486467
         },
         "https://aktuelbrosurler.com/happycenter/brosurler": {
-            "lastCheckedAt": 1797466192
+            "lastCheckedAt": 1797486413
         },
         "https://aktuelbrosurler.com/kimmarket/brosurler": {
-            "lastCheckedAt": 1797466195
+            "lastCheckedAt": 1797486416
         },
         "https://aktuelbrosurler.com/metrotoptancimarket/brosurler": {
-            "lastCheckedAt": 1797466198
+            "lastCheckedAt": 1797486433
         },
         "https://aktuelbrosurler.com/mopas/brosurler": {
-            "lastCheckedAt": 1797466201
+            "lastCheckedAt": 1797486437
         },
         "https://aktuelbrosurler.com/onurmarket/brosurler": {
-            "lastCheckedAt": 1797466232
+            "lastCheckedAt": 1797486491
         },
         "https://aktuelbrosurler.com/secmarket/brosurler": {
-            "lastCheckedAt": 1797466205
+            "lastCheckedAt": 1797486442
         },
         "https://aktuelbrosurler.com/korkmaz/brosurler": {
-            "lastCheckedAt": 1797466225
+            "lastCheckedAt": 1797486464
         },
         "https://aktuelbrosurler.com/karaca/brosurler": {
-            "lastCheckedAt": 1797466236
+            "lastCheckedAt": 1797486493
         }
     },
-    "queue": [
-        {
-            "source_key": "ab_380a0609560145b6940053e38cb8d208",
-            "brochure_key": "380a0609560145b6940053e38cb8d208",
-            "market": "A101",
-            "title": "Sadece Online Alışverişe Özel Aldın Aldın A101 Ekstra Aktüel Ürünler Broşürü 17 Aralık 2026",
-            "href": "https://aktuelbrosurler.com/a101/brosurler/sadece-online-alisverise-ozel-aldin-aldin-a101-ekstra-aktuel-urunler-brosuru-17-aralik-2026_380a0609560145b6940053e38cb8d208",
-            "tries": 1,
-            "not_before": "2026-12-17"
-        }
-    ],
+    "queue": [],
     "uploaded": {
         "ab_23cd4c80453844faada4ebd1c9aa8985": true,
         "ab_ae00fd6a1c944481a7aa70ddf2bca39f": true,
@@ -2020,7 +2010,8 @@
         "ab_d2cbc33f0e2f4865880c3eed7a2dfa2a": true,
         "ab_5b1c89f9f6184af3995e137f5d9c9e67": true,
         "ab_883445a2d13e42c5806be15eba206600": true,
-        "ab_cadf29090b6b4076a0cd89882e0a3e30": true
+        "ab_cadf29090b6b4076a0cd89882e0a3e30": true,
+        "ab_380a0609560145b6940053e38cb8d208": true
     },
-    "lastDrainAt": 1797466627
+    "lastDrainAt": 1797486615
 }
