@@ -1,125 +1,83 @@
 {
     "markets": {
         "https://aktuelbrosurler.com/migros/brosurler": {
-            "lastCheckedAt": 1797444959
+            "lastCheckedAt": 1797466251
         },
         "https://aktuelbrosurler.com/bizimtoptanmarket/brosurler": {
-            "lastCheckedAt": 1797444918
+            "lastCheckedAt": 1797466216
         },
         "https://aktuelbrosurler.com/a101/brosurler": {
-            "lastCheckedAt": 1797444923
+            "lastCheckedAt": 1797466220
         },
         "https://aktuelbrosurler.com/bim/brosurler": {
-            "lastCheckedAt": 1797444831
+            "lastCheckedAt": 1797466169
         },
         "https://aktuelbrosurler.com/sok-market/brosurler": {
-            "lastCheckedAt": 1797444946
+            "lastCheckedAt": 1797466242
         },
         "https://aktuelbrosurler.com/carrefour/brosurler": {
-            "lastCheckedAt": 1797444834
+            "lastCheckedAt": 1797466174
         },
         "https://aktuelbrosurler.com/watsons/brosurler": {
-            "lastCheckedAt": 1797444951
+            "lastCheckedAt": 1797466245
         },
         "https://aktuelbrosurler.com/rossmann/brosurler": {
-            "lastCheckedAt": 1797444955
+            "lastCheckedAt": 1797466247
         },
         "https://aktuelbrosurler.com/tarim-kredi-kooperatif_market/brosurler": {
-            "lastCheckedAt": 1797444851
+            "lastCheckedAt": 1797466181
         },
         "https://aktuelbrosurler.com/hakmar/brosurler": {
-            "lastCheckedAt": 1797444893
+            "lastCheckedAt": 1797466209
         },
         "https://aktuelbrosurler.com/gratis/brosurler": {
-            "lastCheckedAt": 1797444904
+            "lastCheckedAt": 1797466213
         },
         "https://aktuelbrosurler.com/altunmarket/brosurler": {
-            "lastCheckedAt": 1797444859
+            "lastCheckedAt": 1797466185
         },
         "https://aktuelbrosurler.com/bicenmarket/brosurler": {
-            "lastCheckedAt": 1797444866
+            "lastCheckedAt": 1797466189
         },
         "https://aktuelbrosurler.com/cagrimarket/brosurler": {
-            "lastCheckedAt": 1797444838
+            "lastCheckedAt": 1797466178
         },
         "https://aktuelbrosurler.com/file-market/brosurler": {
-            "lastCheckedAt": 1797444933
+            "lastCheckedAt": 1797466229
         },
         "https://aktuelbrosurler.com/happycenter/brosurler": {
-            "lastCheckedAt": 1797444872
+            "lastCheckedAt": 1797466192
         },
         "https://aktuelbrosurler.com/kimmarket/brosurler": {
-            "lastCheckedAt": 1797444876
+            "lastCheckedAt": 1797466195
         },
         "https://aktuelbrosurler.com/metrotoptancimarket/brosurler": {
-            "lastCheckedAt": 1797444880
+            "lastCheckedAt": 1797466198
         },
         "https://aktuelbrosurler.com/mopas/brosurler": {
-            "lastCheckedAt": 1797444884
+            "lastCheckedAt": 1797466201
         },
         "https://aktuelbrosurler.com/onurmarket/brosurler": {
-            "lastCheckedAt": 1797444938
+            "lastCheckedAt": 1797466232
         },
         "https://aktuelbrosurler.com/secmarket/brosurler": {
-            "lastCheckedAt": 1797444889
+            "lastCheckedAt": 1797466205
         },
         "https://aktuelbrosurler.com/korkmaz/brosurler": {
-            "lastCheckedAt": 1797444929
+            "lastCheckedAt": 1797466225
         },
         "https://aktuelbrosurler.com/karaca/brosurler": {
-            "lastCheckedAt": 1797444942
+            "lastCheckedAt": 1797466236
         }
     },
     "queue": [
-        {
-            "source_key": "ab_b7faa5e221e942f6ab0e9e9da348c70f",
-            "brochure_key": "b7faa5e221e942f6ab0e9e9da348c70f",
-            "market": "Bizim Toptan Market",
-            "title": "HORECA'ya Özel İndirim Broşürü",
-            "href": "https://aktuelbrosurler.com/bizim-toptan-market/brosurler/horeca-ya-ozel-indirim-brosuru_b7faa5e221e942f6ab0e9e9da348c70f",
-            "tries": 0
-        },
-        {
-            "source_key": "ab_d2cbc33f0e2f4865880c3eed7a2dfa2a",
-            "brochure_key": "d2cbc33f0e2f4865880c3eed7a2dfa2a",
-            "market": "Bizim Toptan Market",
-            "title": "Bizim Gross İndirim Bülteni Broşürü",
-            "href": "https://aktuelbrosurler.com/bizim-toptan-market/brosurler/bizim-gross-indirim-bulteni-brosuru_d2cbc33f0e2f4865880c3eed7a2dfa2a",
-            "tries": 0
-        },
-        {
-            "source_key": "ab_5b1c89f9f6184af3995e137f5d9c9e67",
-            "brochure_key": "5b1c89f9f6184af3995e137f5d9c9e67",
-            "market": "Bizim Toptan Market",
-            "title": "Bizim Toptan Market İndirim Bülteni Broşürü - Haftanın Fırsatları",
-            "href": "https://aktuelbrosurler.com/bizim-toptan-market/brosurler/bizim-toptan-market-indirim-bulteni-brosuru-haftanin-firsatlari_5b1c89f9f6184af3995e137f5d9c9e67",
-            "tries": 0
-        },
         {
             "source_key": "ab_380a0609560145b6940053e38cb8d208",
             "brochure_key": "380a0609560145b6940053e38cb8d208",
             "market": "A101",
             "title": "Sadece Online Alışverişe Özel Aldın Aldın A101 Ekstra Aktüel Ürünler Broşürü 17 Aralık 2026",
             "href": "https://aktuelbrosurler.com/a101/brosurler/sadece-online-alisverise-ozel-aldin-aldin-a101-ekstra-aktuel-urunler-brosuru-17-aralik-2026_380a0609560145b6940053e38cb8d208",
-            "tries": 0,
-            "not_before": "2026-12-17"
-        },
-        {
-            "source_key": "ab_883445a2d13e42c5806be15eba206600",
-            "brochure_key": "883445a2d13e42c5806be15eba206600",
-            "market": "A101",
-            "title": "A101 Tazenin Yıldızları Broşürü 17-20 Aralık 2026",
-            "href": "https://aktuelbrosurler.com/a101/brosurler/a101-tazenin-yildizlari-brosuru-17-20-aralik-2026_883445a2d13e42c5806be15eba206600",
-            "tries": 0,
-            "not_before": "2026-12-17"
-        },
-        {
-            "source_key": "ab_cadf29090b6b4076a0cd89882e0a3e30",
-            "brochure_key": "cadf29090b6b4076a0cd89882e0a3e30",
-            "market": "A101",
-            "title": "A101 Aldın Aldın Aktüel Ürünler Broşürü 17-31 Aralık 2026 Stoklarla Sınırlı",
-            "href": "https://aktuelbrosurler.com/a101/brosurler/a101-aldin-aldin-aktuel-urunler-brosuru-17-31-aralik-2026-stoklarla-sinirli_cadf29090b6b4076a0cd89882e0a3e30",
-            "tries": 0,
+            "tries": 1,
             "not_before": "2026-12-17"
         }
     ],
@@ -2057,7 +2015,12 @@
         "ab_426558b5225b49c890488271f83c509a": true,
         "ab_04635002910c4e31af265b5962032707": true,
         "ab_ec4a585e2f4042bf9a225034690c2037": true,
-        "ab_0b630bc8125143e9852e28946f689395": true
+        "ab_0b630bc8125143e9852e28946f689395": true,
+        "ab_b7faa5e221e942f6ab0e9e9da348c70f": true,
+        "ab_d2cbc33f0e2f4865880c3eed7a2dfa2a": true,
+        "ab_5b1c89f9f6184af3995e137f5d9c9e67": true,
+        "ab_883445a2d13e42c5806be15eba206600": true,
+        "ab_cadf29090b6b4076a0cd89882e0a3e30": true
     },
-    "lastDrainAt": 1797445952
+    "lastDrainAt": 1797466627
 }
