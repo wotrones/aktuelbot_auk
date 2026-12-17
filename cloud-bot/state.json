@@ -1,76 +1,85 @@
 {
     "markets": {
         "https://aktuelbrosurler.com/migros/brosurler": {
-            "lastCheckedAt": 1797486508
+            "lastCheckedAt": 1797508721
         },
         "https://aktuelbrosurler.com/bizimtoptanmarket/brosurler": {
-            "lastCheckedAt": 1797486455
+            "lastCheckedAt": 1797508686
         },
         "https://aktuelbrosurler.com/a101/brosurler": {
-            "lastCheckedAt": 1797486459
+            "lastCheckedAt": 1797508690
         },
         "https://aktuelbrosurler.com/bim/brosurler": {
-            "lastCheckedAt": 1797486389
+            "lastCheckedAt": 1797508628
         },
         "https://aktuelbrosurler.com/sok-market/brosurler": {
-            "lastCheckedAt": 1797486497
+            "lastCheckedAt": 1797508710
         },
         "https://aktuelbrosurler.com/carrefour/brosurler": {
-            "lastCheckedAt": 1797486392
+            "lastCheckedAt": 1797508631
         },
         "https://aktuelbrosurler.com/watsons/brosurler": {
-            "lastCheckedAt": 1797486501
+            "lastCheckedAt": 1797508714
         },
         "https://aktuelbrosurler.com/rossmann/brosurler": {
-            "lastCheckedAt": 1797486505
+            "lastCheckedAt": 1797508717
         },
         "https://aktuelbrosurler.com/tarim-kredi-kooperatif_market/brosurler": {
-            "lastCheckedAt": 1797486400
+            "lastCheckedAt": 1797508640
         },
         "https://aktuelbrosurler.com/hakmar/brosurler": {
-            "lastCheckedAt": 1797486447
+            "lastCheckedAt": 1797508675
         },
         "https://aktuelbrosurler.com/gratis/brosurler": {
-            "lastCheckedAt": 1797486450
+            "lastCheckedAt": 1797508682
         },
         "https://aktuelbrosurler.com/altunmarket/brosurler": {
-            "lastCheckedAt": 1797486404
+            "lastCheckedAt": 1797508644
         },
         "https://aktuelbrosurler.com/bicenmarket/brosurler": {
-            "lastCheckedAt": 1797486407
+            "lastCheckedAt": 1797508651
         },
         "https://aktuelbrosurler.com/cagrimarket/brosurler": {
-            "lastCheckedAt": 1797486396
+            "lastCheckedAt": 1797508638
         },
         "https://aktuelbrosurler.com/file-market/brosurler": {
-            "lastCheckedAt": 1797486467
+            "lastCheckedAt": 1797508697
         },
         "https://aktuelbrosurler.com/happycenter/brosurler": {
-            "lastCheckedAt": 1797486413
+            "lastCheckedAt": 1797508655
         },
         "https://aktuelbrosurler.com/kimmarket/brosurler": {
-            "lastCheckedAt": 1797486416
+            "lastCheckedAt": 1797508660
         },
         "https://aktuelbrosurler.com/metrotoptancimarket/brosurler": {
-            "lastCheckedAt": 1797486433
+            "lastCheckedAt": 1797508663
         },
         "https://aktuelbrosurler.com/mopas/brosurler": {
-            "lastCheckedAt": 1797486437
+            "lastCheckedAt": 1797508667
         },
         "https://aktuelbrosurler.com/onurmarket/brosurler": {
-            "lastCheckedAt": 1797486491
+            "lastCheckedAt": 1797508701
         },
         "https://aktuelbrosurler.com/secmarket/brosurler": {
-            "lastCheckedAt": 1797486442
+            "lastCheckedAt": 1797508670
         },
         "https://aktuelbrosurler.com/korkmaz/brosurler": {
-            "lastCheckedAt": 1797486464
+            "lastCheckedAt": 1797508693
         },
         "https://aktuelbrosurler.com/karaca/brosurler": {
-            "lastCheckedAt": 1797486493
+            "lastCheckedAt": 1797508708
         }
     },
-    "queue": [],
+    "queue": [
+        {
+            "source_key": "ab_b4ee65a4ef144aeca6d025ef67bbbc59",
+            "brochure_key": "b4ee65a4ef144aeca6d025ef67bbbc59",
+            "market": "Carrefour",
+            "title": "Carrefour Marketlerde Geçerli İndirim Bülteni Kataloğu",
+            "href": "https://aktuelbrosurler.com/carrefour/brosurler/carrefour-marketlerde-gecerli-indirim-bulteni-katalogu_b4ee65a4ef144aeca6d025ef67bbbc59",
+            "tries": 1
+        }
+    ],
     "uploaded": {
         "ab_23cd4c80453844faada4ebd1c9aa8985": true,
         "ab_ae00fd6a1c944481a7aa70ddf2bca39f": true,
@@ -2011,7 +2020,13 @@
         "ab_5b1c89f9f6184af3995e137f5d9c9e67": true,
         "ab_883445a2d13e42c5806be15eba206600": true,
         "ab_cadf29090b6b4076a0cd89882e0a3e30": true,
-        "ab_380a0609560145b6940053e38cb8d208": true
+        "ab_380a0609560145b6940053e38cb8d208": true,
+        "ab_ea712107c0064ac3a178a3879d31a6f5": true,
+        "ab_203ad052401b447da991a166beb13fba": true,
+        "ab_09787513a718466a8dc64b58b63823ff": true,
+        "ab_68757a7e14704359918f1e6e99587304": true,
+        "ab_4fb2a1779c2f4ed7a7c74b9f657c2c3b": true,
+        "ab_869fc914383d4ed38fd3452a23edda38": true
     },
-    "lastDrainAt": 1797486615
+    "lastDrainAt": 1797509474
 }
