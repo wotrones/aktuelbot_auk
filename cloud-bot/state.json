@@ -1,90 +1,90 @@
 {
     "markets": {
         "https://aktuelbrosurler.com/migros/brosurler": {
-            "lastCheckedAt": 1797927546
+            "lastCheckedAt": 1797955159
         },
         "https://aktuelbrosurler.com/bizimtoptanmarket/brosurler": {
-            "lastCheckedAt": 1797927494
+            "lastCheckedAt": 1797955110
         },
         "https://aktuelbrosurler.com/a101/brosurler": {
-            "lastCheckedAt": 1797927498
+            "lastCheckedAt": 1797955115
         },
         "https://aktuelbrosurler.com/bim/brosurler": {
-            "lastCheckedAt": 1797927410
+            "lastCheckedAt": 1797955031
         },
         "https://aktuelbrosurler.com/sok-market/brosurler": {
-            "lastCheckedAt": 1797927536
+            "lastCheckedAt": 1797955147
         },
         "https://aktuelbrosurler.com/carrefour/brosurler": {
-            "lastCheckedAt": 1797927420
+            "lastCheckedAt": 1797955037
         },
         "https://aktuelbrosurler.com/watsons/brosurler": {
-            "lastCheckedAt": 1797927538
+            "lastCheckedAt": 1797955152
         },
         "https://aktuelbrosurler.com/rossmann/brosurler": {
-            "lastCheckedAt": 1797927542
+            "lastCheckedAt": 1797955157
         },
         "https://aktuelbrosurler.com/tarim-kredi-kooperatif_market/brosurler": {
-            "lastCheckedAt": 1797927428
+            "lastCheckedAt": 1797955048
         },
         "https://aktuelbrosurler.com/hakmar/brosurler": {
-            "lastCheckedAt": 1797927480
+            "lastCheckedAt": 1797955090
         },
         "https://aktuelbrosurler.com/gratis/brosurler": {
-            "lastCheckedAt": 1797927484
+            "lastCheckedAt": 1797955094
         },
         "https://aktuelbrosurler.com/altunmarket/brosurler": {
-            "lastCheckedAt": 1797927436
+            "lastCheckedAt": 1797955053
         },
         "https://aktuelbrosurler.com/bicenmarket/brosurler": {
-            "lastCheckedAt": 1797927441
+            "lastCheckedAt": 1797955059
         },
         "https://aktuelbrosurler.com/cagrimarket/brosurler": {
-            "lastCheckedAt": 1797927424
+            "lastCheckedAt": 1797955041
         },
         "https://aktuelbrosurler.com/file-market/brosurler": {
-            "lastCheckedAt": 1797927513
+            "lastCheckedAt": 1797955127
         },
         "https://aktuelbrosurler.com/happycenter/brosurler": {
-            "lastCheckedAt": 1797927452
+            "lastCheckedAt": 1797955065
         },
         "https://aktuelbrosurler.com/kimmarket/brosurler": {
-            "lastCheckedAt": 1797927458
+            "lastCheckedAt": 1797955070
         },
         "https://aktuelbrosurler.com/metrotoptancimarket/brosurler": {
-            "lastCheckedAt": 1797927465
+            "lastCheckedAt": 1797955074
         },
         "https://aktuelbrosurler.com/mopas/brosurler": {
-            "lastCheckedAt": 1797927472
+            "lastCheckedAt": 1797955079
         },
         "https://aktuelbrosurler.com/onurmarket/brosurler": {
-            "lastCheckedAt": 1797927517
+            "lastCheckedAt": 1797955134
         },
         "https://aktuelbrosurler.com/secmarket/brosurler": {
-            "lastCheckedAt": 1797927476
+            "lastCheckedAt": 1797955084
         },
         "https://aktuelbrosurler.com/korkmaz/brosurler": {
-            "lastCheckedAt": 1797927501
+            "lastCheckedAt": 1797955120
         },
         "https://aktuelbrosurler.com/karaca/brosurler": {
-            "lastCheckedAt": 1797927526
+            "lastCheckedAt": 1797955142
         }
     },
     "queue": [
         {
-            "source_key": "ab_6f3ffce9075147a788450d6e206c4eca",
-            "brochure_key": "6f3ffce9075147a788450d6e206c4eca",
-            "market": "Migros",
-            "title": "Migros'larda Geçerli İndirim Bülteni Kataloğu - Her 50 TL'lik Alışverişe Seç-Al",
-            "href": "https://aktuelbrosurler.com/migros/brosurler/migros-larda-gecerli-indirim-bulteni-katalogu-her-50-tl-lik-alisverise-sec-al_6f3ffce9075147a788450d6e206c4eca",
+            "source_key": "ab_5babb884a46d477693b6550321d1b48b",
+            "brochure_key": "5babb884a46d477693b6550321d1b48b",
+            "market": "Altun Market",
+            "title": "Altun Market İndirim Bülteni Broşürü",
+            "href": "https://aktuelbrosurler.com/altun-market/brosurler/altun-market-indirim-bulteni-brosuru_5babb884a46d477693b6550321d1b48b",
             "tries": 0
         },
         {
-            "source_key": "ab_e1b7b9dece8047de9335feb3df929798",
-            "brochure_key": "e1b7b9dece8047de9335feb3df929798",
-            "market": "Migros",
-            "title": "Migros'larda Geçerli İndirim Bülteni Kataloğu - Migros İle Yeni Yıl Hepimize İyi Gelecek!",
-            "href": "https://aktuelbrosurler.com/migros/brosurler/migros-larda-gecerli-indirim-bulteni-katalogu-migros-ile-yeni-yil-hepimize-iyi-gelecek_e1b7b9dece8047de9335feb3df929798",
+            "source_key": "ab_696b9505697e4652bd8627203b8cc948",
+            "brochure_key": "696b9505697e4652bd8627203b8cc948",
+            "market": "Biçen Market",
+            "title": "Salı Günü Meyve ve Sebze Reyonu Fırsatları",
+            "href": "https://aktuelbrosurler.com/bicen-market/brosurler/sali-gunu-meyve-ve-sebze-reyonu-firsatlari_696b9505697e4652bd8627203b8cc948",
             "tries": 0
         }
     ],
@@ -2078,7 +2078,9 @@
         "ab_64b4c3a6afe6486298e55a56e8cdc391": true,
         "ab_d2eb2d49842047e5969afd9af5fcd23c": true,
         "ab_c70f97e5f3964d0384b01a97104cf7db": true,
-        "ab_f51977bb952d4fcc96619b49a5ac435c": true
+        "ab_f51977bb952d4fcc96619b49a5ac435c": true,
+        "ab_6f3ffce9075147a788450d6e206c4eca": true,
+        "ab_e1b7b9dece8047de9335feb3df929798": true
     },
-    "lastDrainAt": 1797928796
+    "lastDrainAt": 1797956305
 }
