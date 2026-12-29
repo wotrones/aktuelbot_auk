@@ -1,73 +1,73 @@
 {
     "markets": {
         "https://aktuelbrosurler.com/migros/brosurler": {
-            "lastCheckedAt": 1798534458
+            "lastCheckedAt": 1798563164
         },
         "https://aktuelbrosurler.com/bizimtoptanmarket/brosurler": {
-            "lastCheckedAt": 1798534404
+            "lastCheckedAt": 1798563114
         },
         "https://aktuelbrosurler.com/a101/brosurler": {
-            "lastCheckedAt": 1798534409
+            "lastCheckedAt": 1798563120
         },
         "https://aktuelbrosurler.com/bim/brosurler": {
-            "lastCheckedAt": 1798534339
+            "lastCheckedAt": 1798563034
         },
         "https://aktuelbrosurler.com/sok-market/brosurler": {
-            "lastCheckedAt": 1798534439
+            "lastCheckedAt": 1798563147
         },
         "https://aktuelbrosurler.com/carrefour/brosurler": {
-            "lastCheckedAt": 1798534345
+            "lastCheckedAt": 1798563038
         },
         "https://aktuelbrosurler.com/watsons/brosurler": {
-            "lastCheckedAt": 1798534447
+            "lastCheckedAt": 1798563156
         },
         "https://aktuelbrosurler.com/rossmann/brosurler": {
-            "lastCheckedAt": 1798534452
+            "lastCheckedAt": 1798563161
         },
         "https://aktuelbrosurler.com/tarim-kredi-kooperatif_market/brosurler": {
-            "lastCheckedAt": 1798534355
+            "lastCheckedAt": 1798563051
         },
         "https://aktuelbrosurler.com/hakmar/brosurler": {
-            "lastCheckedAt": 1798534393
+            "lastCheckedAt": 1798563102
         },
         "https://aktuelbrosurler.com/gratis/brosurler": {
-            "lastCheckedAt": 1798534399
+            "lastCheckedAt": 1798563109
         },
         "https://aktuelbrosurler.com/altunmarket/brosurler": {
-            "lastCheckedAt": 1798534358
+            "lastCheckedAt": 1798563057
         },
         "https://aktuelbrosurler.com/bicenmarket/brosurler": {
-            "lastCheckedAt": 1798534364
+            "lastCheckedAt": 1798563066
         },
         "https://aktuelbrosurler.com/cagrimarket/brosurler": {
-            "lastCheckedAt": 1798534349
+            "lastCheckedAt": 1798563046
         },
         "https://aktuelbrosurler.com/file-market/brosurler": {
-            "lastCheckedAt": 1798534421
+            "lastCheckedAt": 1798563130
         },
         "https://aktuelbrosurler.com/happycenter/brosurler": {
-            "lastCheckedAt": 1798534368
+            "lastCheckedAt": 1798563078
         },
         "https://aktuelbrosurler.com/kimmarket/brosurler": {
-            "lastCheckedAt": 1798534373
+            "lastCheckedAt": 1798563082
         },
         "https://aktuelbrosurler.com/metrotoptancimarket/brosurler": {
-            "lastCheckedAt": 1798534377
+            "lastCheckedAt": 1798563089
         },
         "https://aktuelbrosurler.com/mopas/brosurler": {
-            "lastCheckedAt": 1798534383
+            "lastCheckedAt": 1798563094
         },
         "https://aktuelbrosurler.com/onurmarket/brosurler": {
-            "lastCheckedAt": 1798534427
+            "lastCheckedAt": 1798563135
         },
         "https://aktuelbrosurler.com/secmarket/brosurler": {
-            "lastCheckedAt": 1798534387
+            "lastCheckedAt": 1798563098
         },
         "https://aktuelbrosurler.com/korkmaz/brosurler": {
-            "lastCheckedAt": 1798534414
+            "lastCheckedAt": 1798563125
         },
         "https://aktuelbrosurler.com/karaca/brosurler": {
-            "lastCheckedAt": 1798534433
+            "lastCheckedAt": 1798563141
         }
     },
     "queue": [],
@@ -2136,7 +2136,13 @@
         "ab_9a05d79b6a1347c5a83b765ffdf495c3": true,
         "ab_3b59184590b24534834b565f7dea14a3": true,
         "ab_8854ec696e8044fd935629471c80b80a": true,
-        "ab_907d735665e8407589f799c7bc157deb": true
+        "ab_907d735665e8407589f799c7bc157deb": true,
+        "ab_be4056d638774c28baa869dde850de8c": true,
+        "ab_00d293c18ab54b2e92ab49683c52a448": true,
+        "ab_7580a5794aad46388ada1b7c9635a2dd": true,
+        "ab_0c2fc9bb783b4b3ea53c165b6feae7fa": true,
+        "ab_e74c60900f184b749355e914d2954f40": true,
+        "ab_422fa91ea826467eaa8a9e5e92091bfb": true
     },
-    "lastDrainAt": 1798509148
+    "lastDrainAt": 1798563441
 }
